@@ -60,4 +60,4 @@ Linux / Host OS
 [![TikTok](https://img.shields.io/badge/TikTok-@okdaemon-000000?style=flat&logo=tiktok)](https://www.tiktok.com/@okdaemon)
 [![Threads](https://img.shields.io/badge/Threads-@okdaemonn-000000?style=flat&logo=threads)](https://www.threads.com/@okdaemonn)
 [![Reddit](https://img.shields.io/badge/Reddit-u/okdaemon-FF4500?style=flat&logo=reddit)](https://www.reddit.com/user/okdaemon)
-[![Discord](https://img.shields.io/badge/Discord-okdserver-5865F2?style=flat&logo=discord)](https://discord.gg/okdserver)
+[![Discord](https://img.shields.io/badge/Discord-okdserver-5865F2?style=flat&logo=discord)](https://discord.gg/FvJGkV9cw)
