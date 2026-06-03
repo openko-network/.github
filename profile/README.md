@@ -46,6 +46,18 @@ Linux / Host OS
 ## Get involved
 
 - Website: [openko.network](https://openko.network)
-- Start with [RFC 0001](https://github.com/openko-network/openko_scaffold/blob/main/rfcs/0001-openko-vision.md) — the constitutional principles
+- Start with [RFC 0001](https://github.com/openko-network/openko/blob/main/rfcs/0001-openko-vision.md) — the constitutional principles
 - Contact: [info@openko.network](mailto:info@openko.network)
 - License: [OCPL v1.1](https://openko.network/ocpl)
+
+---
+
+## Community
+
+[![X](https://img.shields.io/badge/X-@okdaemon-000000?style=flat&logo=x)](https://x.com/okdaemon)
+[![YouTube](https://img.shields.io/badge/YouTube-@okdaemon-FF0000?style=flat&logo=youtube)](https://www.youtube.com/@okdaemon)
+[![Instagram](https://img.shields.io/badge/Instagram-@okdaemonn-E4405F?style=flat&logo=instagram)](https://www.instagram.com/okdaemonn)
+[![TikTok](https://img.shields.io/badge/TikTok-@okdaemon-000000?style=flat&logo=tiktok)](https://www.tiktok.com/@okdaemon)
+[![Threads](https://img.shields.io/badge/Threads-@okdaemonn-000000?style=flat&logo=threads)](https://www.threads.com/@okdaemonn)
+[![Reddit](https://img.shields.io/badge/Reddit-u/okdaemon-FF4500?style=flat&logo=reddit)](https://www.reddit.com/user/okdaemon)
+[![Discord](https://img.shields.io/badge/Discord-okdserver-5865F2?style=flat&logo=discord)](https://discord.gg/okdserver)
