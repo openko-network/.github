@@ -28,6 +28,10 @@ Linux / Host OS
 
 ---
 
+## Introduction
+
+[![OpenKO Introduction Video](https://img.youtube.com/vi/KvM516jxxDs/maxresdefault.jpg)](https://www.youtube.com/watch?v=KvM516jxxDs)
+
 ## Status
 
 **Phase 0 complete** — 14 RFCs, 12 specs, 41 design docs, 4-language SDKs.  
